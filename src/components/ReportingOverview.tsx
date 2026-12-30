@@ -110,6 +110,7 @@ export const ReportingOverview: React.FC<ReportingOverviewProps> = ({
           </button>
           <button
             type="button"
+            data-demo="reports-export"
             onClick={exportCsv}
             className="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors cursor-pointer whitespace-nowrap"
           >
@@ -122,7 +123,10 @@ export const ReportingOverview: React.FC<ReportingOverviewProps> = ({
       </div>
 
       {/* Charts Row */}
-      <div className="grid grid-cols-1 lg:grid-cols-2 gap-gutter-lg">
+      <div
+        data-demo="reports-charts"
+        className="grid grid-cols-1 lg:grid-cols-2 gap-gutter-lg"
+      >
         <section className="p-gutter-lg rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-gutter-md">
           <div className="flex items-center justify-between">
             <div>
@@ -219,7 +223,10 @@ export const ReportingOverview: React.FC<ReportingOverviewProps> = ({
       </div>
 
       {/* Audit Sign-off Log Table */}
-      <section className="rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant overflow-x-auto">
+      <section
+        data-demo="reports-table"
+        className="rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant overflow-x-auto"
+      >
         <div className="p-gutter-lg border-b border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-between">
           <h2 className="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface">
             Audit Sign-Off Register

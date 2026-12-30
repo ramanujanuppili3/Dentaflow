@@ -103,7 +103,10 @@ export const ActionManagement: React.FC<ActionManagementProps> = ({
       </div>
 
       {/* Filter Tabs */}
-      <div className="p-gutter-md rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant flex flex-wrap items-center justify-between gap-gutter-md">
+      <div
+        data-demo="actions-filters"
+        className="p-gutter-md rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant flex flex-wrap items-center justify-between gap-gutter-md"
+      >
         <div className="flex flex-wrap items-center gap-gutter-xs">
           {(['All', 'Open', 'In Progress', 'Completed'] as const).map((status) => {
             const active = filter === status;
@@ -133,7 +136,10 @@ export const ActionManagement: React.FC<ActionManagementProps> = ({
       </div>
 
       {/* Actions Table / Cards */}
-      <div className="rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant overflow-x-auto">
+      <div
+        data-demo="actions-table"
+        className="rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant overflow-x-auto"
+      >
         <table className="w-full text-left border-collapse">
           <thead>
             <tr className="bg-light-surface-container-low dark:bg-dark-surface-container border-b border-light-outline-variant dark:border-dark-outline-variant">

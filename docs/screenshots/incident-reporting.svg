@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" font-family="'Instrument Sans', 'Segoe UI', Arial, sans-serif">
+  <rect width="1280" height="720" fill="#F7F9FC"/>
+  <rect width="1280" height="64" fill="#FFFFFF"/>
+  <line x1="0" y1="64" x2="1280" y2="64" stroke="#C4C5D7"/>
+  <rect x="40" y="16" width="32" height="32" rx="6" fill="#0037B0"/>
+  <path d="M50 26h12M50 32h12M50 38h8" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+  <text x="82" y="38" fill="#1A1B23" font-size="18" font-weight="700" font-family="'Space Grotesk', 'Segoe UI', sans-serif">Dentaflow</text>
+  <text x="220" y="37" fill="#434655" font-size="13" font-weight="600">Dashboard</text>
+  <text x="314" y="37" fill="#434655" font-size="13" font-weight="600">Checklists</text>
+  <rect x="394" y="17" width="88" height="30" rx="6" fill="#DCE1FF"/>
+  <text x="410" y="37" fill="#1D2C63" font-size="13" font-weight="600">Incidents</text>
+  <text x="498" y="37" fill="#434655" font-size="13" font-weight="600">Actions</text>
+  <text x="566" y="37" fill="#434655" font-size="13" font-weight="600">Reports</text>
+  <rect x="1034" y="20" width="84" height="24" rx="12" fill="#F0F3F9" stroke="#C4C5D7"/>
+  <text x="1044" y="36" fill="#434655" font-size="11" font-weight="600">Quality Lead</text>
+  <text x="1128" y="37" fill="#1A1B23" font-size="13" font-weight="600">Dr. S. Vermeulen</text>
+  <rect y="64" width="1280" height="38" fill="#F0F3F9"/>
+  <line x1="0" y1="102" x2="1280" y2="102" stroke="#C4C5D7"/>
+  <circle cx="48" cy="83" r="4" fill="#434655"/>
+  <text x="60" y="88" fill="#1A1B23" font-size="13" font-weight="600">Brussels Central (BRU-01)</text>
+  <text x="1055" y="88" fill="#434655" font-size="12" font-family="'Space Mono', monospace">22 Dec 2026 • Morning Shift</text>
+  <text x="40" y="152" fill="#1A1B23" font-size="28" font-weight="700" font-family="'Space Grotesk', 'Segoe UI', sans-serif">Incident Reporting</text>
+  <text x="40" y="178" fill="#434655" font-size="14">Log equipment faults, sterilisation deviations, and patient safety events across all clinics.</text>
+  <rect x="1086" y="132" width="154" height="40" rx="6" fill="#0037B0"/>
+  <text x="1114" y="157" fill="#FFFFFF" font-size="14" font-weight="600">+  Log Incident</text>
+  <!-- Toolbar -->
+  <rect x="40" y="204" width="1200" height="58" rx="8" fill="#FFFFFF" stroke="#C4C5D7"/>
+  <rect x="58" y="218" width="52" height="30" rx="6" fill="#DCE1FF"/>
+  <text x="76" y="238" fill="#1D2C63" font-size="13" font-weight="600">All</text>
+  <text x="128" y="238" fill="#434655" font-size="13" font-weight="600">Open</text>
+  <text x="184" y="238" fill="#434655" font-size="13" font-weight="600">Investigating</text>
+  <text x="290" y="238" fill="#434655" font-size="13" font-weight="600">Resolved</text>
+  <rect x="960" y="216" width="262" height="34" rx="6" fill="#FFFFFF" stroke="#C4C5D7"/>
+  <text x="976" y="238" fill="#747686" font-size="13">Search incidents or equipment...</text>
+  <!-- Cards -->
+  <g transform="translate(40,280)">
+    <rect width="1200" height="126" rx="8" fill="#FFFFFF" stroke="#C4C5D7"/>
+    <text x="24" y="30" fill="#434655" font-size="12" font-family="'Space Mono', monospace">INC-2026-041</text>
+    <text x="132" y="30" fill="#434655" font-size="12">Brussels Central (BRU-01) • Sterilisation &amp; Hygiene •</text>
+    <text x="438" y="30" fill="#0037B0" font-size="12" font-family="'Space Mono', monospace">Ref CHK-01</text>
+    <text x="24" y="58" fill="#1A1B23" font-size="18" font-weight="600">Autoclave door gasket slow pressure decay on cycle #4176</text>
+    <text x="24" y="80" fill="#434655" font-size="13">Chamber pressure dropped 0.12 bar below threshold during drying phase on AUTOCLAVE-BRU-01.</text>
+    <rect x="1028" y="22" width="48" height="24" rx="12" fill="#FFDAD6"/>
+    <text x="1039" y="38" fill="#93000A" font-size="11" font-weight="600">High</text>
+    <rect x="1084" y="22" width="92" height="24" rx="12" fill="#DCE1FF"/>
+    <text x="1095" y="38" fill="#1D2C63" font-size="11" font-weight="600">Investigating</text>
+    <line x1="24" y1="92" x2="1176" y2="92" stroke="#E8ECF5"/>
+    <text x="24" y="112" fill="#434655" font-size="12" font-family="'Space Mono', monospace">Reported by M. De Vries • 21 Dec 2026 • 16:12 CET • AUTOCLAVE-BRU-01</text>
+    <rect x="1062" y="96" width="114" height="24" rx="5" fill="#FFFFFF" stroke="#C4C5D7"/>
+    <text x="1078" y="112" fill="#1A1B23" font-size="12" font-weight="600">Create Action</text>
+  </g>
+  <g transform="translate(40,420)">
+    <rect width="1200" height="126" rx="8" fill="#FFFFFF" stroke="#C4C5D7"/>
+    <text x="24" y="30" fill="#434655" font-size="12" font-family="'Space Mono', monospace">INC-2026-040</text>
+    <text x="132" y="30" fill="#434655" font-size="12">Brussels Central (BRU-01) • Clinical Waste •</text>
+    <text x="394" y="30" fill="#0037B0" font-size="12" font-family="'Space Mono', monospace">Ref CHK-05</text>
+    <text x="24" y="58" fill="#1A1B23" font-size="18" font-weight="600">Sharps container reached 90% fill line in Chair 4</text>
+    <text x="24" y="80" fill="#434655" font-size="13">Morning visual inspection identified container exceeding 75% safe fill line before pickup.</text>
+    <rect x="1044" y="22" width="66" height="24" rx="12" fill="#FEF3C7"/>
+    <text x="1055" y="38" fill="#78350F" font-size="11" font-weight="600">Medium</text>
+    <rect x="1118" y="22" width="58" height="24" rx="12" fill="#FEF3C7"/>
+    <text x="1132" y="38" fill="#78350F" font-size="11" font-weight="600">Open</text>
+    <line x1="24" y1="92" x2="1176" y2="92" stroke="#E8ECF5"/>
+    <text x="24" y="112" fill="#434655" font-size="12" font-family="'Space Mono', monospace">Reported by M. De Vries • 22 Dec 2026 • 08:28 CET • Chair 4</text>
+    <rect x="1062" y="96" width="114" height="24" rx="5" fill="#FFFFFF" stroke="#C4C5D7"/>
+    <text x="1078" y="112" fill="#1A1B23" font-size="12" font-weight="600">Create Action</text>
+  </g>
+  <g transform="translate(40,560)">
+    <rect width="1200" height="126" rx="8" fill="#FFFFFF" stroke="#C4C5D7"/>
+    <text x="24" y="30" fill="#434655" font-size="12" font-family="'Space Mono', monospace">INC-2026-039</text>
+    <text x="132" y="30" fill="#434655" font-size="12">Antwerp North (ANT-02) • Radiation &amp; CBCT •</text>
+    <text x="404" y="30" fill="#0037B0" font-size="12" font-family="'Space Mono', monospace">Ref RAD-01</text>
+    <text x="24" y="58" fill="#1A1B23" font-size="18" font-weight="600">CBCT room warning beacon flickered during exposure warm-up</text>
+    <text x="24" y="80" fill="#434655" font-size="13">External corridor amber LED intermittently pulsed during standby initialization.</text>
+    <rect x="1010" y="22" width="66" height="24" rx="12" fill="#FEF3C7"/>
+    <text x="1021" y="38" fill="#78350F" font-size="11" font-weight="600">Medium</text>
+    <rect x="1084" y="22" width="92" height="24" rx="12" fill="#DCE1FF"/>
+    <text x="1095" y="38" fill="#1D2C63" font-size="11" font-weight="600">Investigating</text>
+    <line x1="24" y1="92" x2="1176" y2="92" stroke="#E8ECF5"/>
+    <text x="24" y="112" fill="#434655" font-size="12" font-family="'Space Mono', monospace">Reported by Dr. L. Peeters • 20 Dec 2026 • 11:05 CET • CBCT Room A</text>
+    <rect x="1062" y="96" width="114" height="24" rx="5" fill="#FFFFFF" stroke="#C4C5D7"/>
+    <text x="1078" y="112" fill="#1A1B23" font-size="12" font-weight="600">Create Action</text>
+  </g>
+</svg>

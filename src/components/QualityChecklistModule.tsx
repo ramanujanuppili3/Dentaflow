@@ -180,6 +180,7 @@ export const QualityChecklistModule: React.FC<QualityChecklistModuleProps> = ({
 
         <button
           type="button"
+          data-demo="signoff-btn"
           onClick={handleSignOff}
           className="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors cursor-pointer whitespace-nowrap"
         >
@@ -191,9 +192,13 @@ export const QualityChecklistModule: React.FC<QualityChecklistModuleProps> = ({
       </div>
 
       {/* Category Tabs + Progress Bar Card */}
-      <div className="p-gutter-lg rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-gutter-md">
+      <div
+        data-demo="progress-card"
+        className="p-gutter-lg rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-gutter-md"
+      >
         <div className="flex flex-wrap items-center justify-between gap-gutter-md">
           <div
+            data-demo="template-tabs"
             className="flex flex-wrap items-center gap-gutter-xs"
             role="tablist"
             aria-label="Checklist templates"
@@ -203,6 +208,7 @@ export const QualityChecklistModule: React.FC<QualityChecklistModuleProps> = ({
               return (
                 <button
                   key={tpl.id}
+                  data-demo={`tab-${tpl.id}`}
                   type="button"
                   role="tab"
                   aria-selected={selected}
@@ -247,7 +253,11 @@ export const QualityChecklistModule: React.FC<QualityChecklistModuleProps> = ({
       </div>
 
       {/* Checklist Items */}
-      <section aria-label="Checklist verification items" className="flex flex-col gap-gutter-sm">
+      <section
+        data-demo="checklist-section"
+        aria-label="Checklist verification items"
+        className="flex flex-col gap-gutter-sm"
+      >
         {items.map((item) => {
           const isChecked = item.status === 'passed';
           const isExpanded = expandedItemId === item.id;
@@ -261,6 +271,7 @@ export const QualityChecklistModule: React.FC<QualityChecklistModuleProps> = ({
           return (
             <article
               key={item.id}
+              data-demo={`check-row-${item.code}`}
               data-checked={isChecked}
               className={`rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-low border transition-colors ${
                 item.status === 'flagged'
@@ -272,6 +283,7 @@ export const QualityChecklistModule: React.FC<QualityChecklistModuleProps> = ({
                 <div className="flex items-start gap-gutter-md min-w-0 flex-1">
                   <input
                     type="checkbox"
+                    data-demo={`check-input-${item.code}`}
                     checked={isChecked}
                     aria-label={`Verify ${item.code}: ${item.title}`}
                     onChange={(e) =>
@@ -456,6 +468,7 @@ export const QualityChecklistModule: React.FC<QualityChecklistModuleProps> = ({
       {currentShiftSignoff && (
         <div
           role="status"
+          data-demo="signoff-banner"
           className="flex flex-wrap items-center justify-between gap-gutter-md p-gutter-md rounded-md bg-success-container text-on-success-container"
         >
           <div className="flex items-center gap-gutter-sm">

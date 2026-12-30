@@ -92,6 +92,18 @@ export function useDentaflowStore() {
     setState((prev) => ({ ...prev, darkMode: !prev.darkMode }));
   }, []);
 
+  const setDarkMode = useCallback((darkMode: boolean) => {
+    setState((prev) => ({ ...prev, darkMode }));
+  }, []);
+
+  const setSignedOut = useCallback((isSignedOut: boolean) => {
+    setState((prev) => ({ ...prev, isSignedOut }));
+  }, []);
+
+  const restoreState = useCallback((snapshot: DentaflowState) => {
+    setState(snapshot);
+  }, []);
+
   const setChecklistItemStatus = useCallback(
     (categoryId: ChecklistCategoryId, itemId: string, status: ItemStatus) => {
       const time = formatCurrentCetTime();
@@ -395,6 +407,9 @@ export function useDentaflowStore() {
     signOut,
     signInAs,
     toggleDarkMode,
+    setDarkMode,
+    setSignedOut,
+    restoreState,
     setChecklistItemStatus,
     updateChecklistItemNote,
     addChecklistItem,

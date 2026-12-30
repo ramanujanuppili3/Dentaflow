@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" font-family="'Instrument Sans', 'Segoe UI', Arial, sans-serif">
+  <rect width="1280" height="720" fill="#F7F9FC"/>
+  <!-- Brand -->
+  <rect x="548" y="54" width="40" height="40" rx="8" fill="#0037B0"/>
+  <path d="M560 66h16M560 74h16M560 82h10" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="600" y="84" fill="#1A1B23" font-size="28" font-weight="700" font-family="'Space Grotesk', 'Segoe UI', sans-serif">Dentaflow</text>
+  <!-- Login Card -->
+  <rect x="400" y="122" width="480" height="546" rx="10" fill="#FFFFFF" stroke="#C4C5D7"/>
+  <text x="432" y="166" fill="#1A1B23" font-size="22" font-weight="700" font-family="'Space Grotesk', 'Segoe UI', sans-serif">Clinic Role Sign-In</text>
+  <text x="432" y="190" fill="#434655" font-size="13">Select your clinician profile and assigned clinic to continue quality auditing.</text>
+  <text x="432" y="228" fill="#1A1B23" font-size="12" font-weight="600">Staff Role</text>
+  <!-- Role 1 (selected) -->
+  <rect x="432" y="240" width="416" height="56" rx="6" fill="#DCE1FF" fill-opacity="0.6" stroke="#0037B0" stroke-width="1.5"/>
+  <circle cx="464" cy="268" r="16" fill="#E8ECF5"/>
+  <text x="455" y="272" fill="#1A1B23" font-size="11" font-family="'Space Mono', monospace">SV</text>
+  <text x="492" y="264" fill="#1D2C63" font-size="13" font-weight="600">Dr. S. Vermeulen</text>
+  <text x="492" y="281" fill="#434655" font-size="12">Quality Lead</text>
+  <circle cx="820" cy="268" r="10" fill="#0037B0"/>
+  <path d="M815 268l3 3 7-7" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <!-- Role 2 -->
+  <rect x="432" y="306" width="416" height="56" rx="6" fill="#FFFFFF" stroke="#C4C5D7"/>
+  <circle cx="464" cy="334" r="16" fill="#E8ECF5"/>
+  <text x="455" y="338" fill="#1A1B23" font-size="11" font-family="'Space Mono', monospace">MD</text>
+  <text x="492" y="330" fill="#1A1B23" font-size="13" font-weight="600">M. De Vries</text>
+  <text x="492" y="347" fill="#434655" font-size="12">Lead Dental Nurse</text>
+  <!-- Role 3 -->
+  <rect x="432" y="372" width="416" height="56" rx="6" fill="#FFFFFF" stroke="#C4C5D7"/>
+  <circle cx="464" cy="400" r="16" fill="#E8ECF5"/>
+  <text x="455" y="404" fill="#1A1B23" font-size="11" font-family="'Space Mono', monospace">LP</text>
+  <text x="492" y="396" fill="#1A1B23" font-size="13" font-weight="600">Dr. L. Peeters</text>
+  <text x="492" y="413" fill="#434655" font-size="12">Radiation Officer</text>
+  <!-- Role 4 -->
+  <rect x="432" y="438" width="416" height="56" rx="6" fill="#FFFFFF" stroke="#C4C5D7"/>
+  <circle cx="464" cy="466" r="16" fill="#E8ECF5"/>
+  <text x="455" y="470" fill="#1A1B23" font-size="11" font-family="'Space Mono', monospace">KJ</text>
+  <text x="492" y="462" fill="#1A1B23" font-size="13" font-weight="600">K. Janssens</text>
+  <text x="492" y="479" fill="#434655" font-size="12">Clinic Manager</text>
+  <!-- Clinic Site Dropdown -->
+  <text x="432" y="518" fill="#1A1B23" font-size="12" font-weight="600">Clinic Site</text>
+  <rect x="432" y="528" width="416" height="40" rx="6" fill="#FFFFFF" stroke="#C4C5D7"/>
+  <text x="448" y="553" fill="#1A1B23" font-size="13">Brussels Central (BRU-01) — Brussels</text>
+  <path d="M822 544l6 6 6-6" stroke="#434655" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+  <!-- Continue Button -->
+  <rect x="432" y="582" width="416" height="42" rx="6" fill="#0037B0"/>
+  <text x="546" y="608" fill="#FFFFFF" font-size="14" font-weight="600">Continue as Dr. S. Vermeulen</text>
+  <!-- Footer -->
+  <line x1="432" y1="638" x2="848" y2="638" stroke="#E8ECF5"/>
+  <text x="432" y="656" fill="#434655" font-size="11" font-family="'Space Mono', monospace">Local workspace session</text>
+  <text x="748" y="656" fill="#434655" font-size="11" font-weight="600">Reset sample data</text>
+</svg>

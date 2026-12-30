@@ -16,6 +16,7 @@ interface AppShellProps {
   openActionsCount: number;
   darkMode: boolean;
   onToggleDarkMode: () => void;
+  onStartDemo: () => void;
   children: React.ReactNode;
 }
 
@@ -41,6 +42,7 @@ export const AppShell: React.FC<AppShellProps> = ({
   openActionsCount,
   darkMode,
   onToggleDarkMode,
+  onStartDemo,
   children,
 }) => {
   const [clinicMenuOpen, setClinicMenuOpen] = useState(false);
@@ -48,7 +50,10 @@ export const AppShell: React.FC<AppShellProps> = ({
   return (
     <div className="min-h-screen flex flex-col bg-light-surface text-light-on-surface dark:bg-dark-surface dark:text-dark-on-surface">
       {/* Persistent Top App Shell */}
-      <header className="bg-light-surface-container-lowest dark:bg-dark-surface-container-low border-b border-light-outline-variant dark:border-dark-outline-variant sticky top-0 z-30">
+      <header
+        data-demo="header"
+        className="bg-light-surface-container-lowest dark:bg-dark-surface-container-low border-b border-light-outline-variant dark:border-dark-outline-variant sticky top-0 z-30"
+      >
         <div className="max-w-7xl mx-auto px-page-margin h-16 flex items-center justify-between gap-gutter-md">
           <div className="flex items-center gap-gutter-lg min-w-0">
             <button
@@ -78,6 +83,7 @@ export const AppShell: React.FC<AppShellProps> = ({
                 return (
                   <button
                     key={item.id}
+                    data-demo={`nav-${item.id}`}
                     type="button"
                     aria-current={isActive ? 'page' : undefined}
                     onClick={() => onNavigate(item.id)}
@@ -118,6 +124,18 @@ export const AppShell: React.FC<AppShellProps> = ({
             <div className="flex items-center gap-gutter-xs">
               <button
                 type="button"
+                onClick={onStartDemo}
+                title="Play narrated client presentation demo"
+                className="inline-flex items-center gap-1.5 h-9 px-3 rounded border border-light-primary/35 dark:border-dark-primary/40 bg-light-secondary-container/60 dark:bg-dark-secondary-container/60 text-light-on-secondary-container dark:text-dark-on-secondary-container hover:bg-light-secondary-container dark:hover:bg-dark-secondary-container font-label text-label-sm transition-colors cursor-pointer whitespace-nowrap"
+              >
+                <span className="material-symbols-outlined text-[18px]" aria-hidden="true">
+                  play_circle
+                </span>
+                <span className="hidden lg:inline">Client Demo</span>
+              </button>
+              <button
+                type="button"
+                data-demo="theme-toggle"
                 onClick={onToggleDarkMode}
                 aria-label={darkMode ? 'Switch to light mode' : 'Switch to dark mode'}
                 title={darkMode ? 'Light theme' : 'Dark theme'}
@@ -168,11 +186,15 @@ export const AppShell: React.FC<AppShellProps> = ({
         </nav>
 
         {/* Context sub-bar (Clinic site + Date/Shift) */}
-        <div className="bg-light-surface-container-low dark:bg-dark-surface-container border-t border-light-outline-variant dark:border-dark-outline-variant">
+        <div
+          data-demo="context-bar"
+          className="bg-light-surface-container-low dark:bg-dark-surface-container border-t border-light-outline-variant dark:border-dark-outline-variant"
+        >
           <div className="max-w-7xl mx-auto px-page-margin py-gutter-sm flex flex-wrap items-center justify-between gap-gutter-md">
             <div className="relative">
               <button
                 type="button"
+                data-demo="clinic-switcher"
                 onClick={() => setClinicMenuOpen((o) => !o)}
                 aria-expanded={clinicMenuOpen}
                 className="flex items-center gap-gutter-sm rounded px-1.5 py-0.5 -ml-1.5 hover:bg-light-surface-container dark:hover:bg-dark-surface-container-high transition-colors cursor-pointer"
@@ -239,6 +261,7 @@ export const AppShell: React.FC<AppShellProps> = ({
 
             <button
               type="button"
+              data-demo="shift-switcher"
               onClick={() =>
                 onSelectShift(
                   activeShift === 'Morning Shift' ? 'Afternoon Shift' : 'Morning Shift'

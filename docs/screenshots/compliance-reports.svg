@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" font-family="'Instrument Sans', 'Segoe UI', Arial, sans-serif">
+  <rect width="1280" height="720" fill="#F7F9FC"/>
+  <rect width="1280" height="64" fill="#FFFFFF"/>
+  <line x1="0" y1="64" x2="1280" y2="64" stroke="#C4C5D7"/>
+  <rect x="40" y="16" width="32" height="32" rx="6" fill="#0037B0"/>
+  <path d="M50 26h12M50 32h12M50 38h8" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+  <text x="82" y="38" fill="#1A1B23" font-size="18" font-weight="700" font-family="'Space Grotesk', 'Segoe UI', sans-serif">Dentaflow</text>
+  <text x="220" y="37" fill="#434655" font-size="13" font-weight="600">Dashboard</text>
+  <text x="314" y="37" fill="#434655" font-size="13" font-weight="600">Checklists</text>
+  <text x="404" y="37" fill="#434655" font-size="13" font-weight="600">Incidents</text>
+  <text x="488" y="37" fill="#434655" font-size="13" font-weight="600">Actions</text>
+  <rect x="552" y="17" width="76" height="30" rx="6" fill="#DCE1FF"/>
+  <text x="566" y="37" fill="#1D2C63" font-size="13" font-weight="600">Reports</text>
+  <rect x="1034" y="20" width="84" height="24" rx="12" fill="#F0F3F9" stroke="#C4C5D7"/>
+  <text x="1044" y="36" fill="#434655" font-size="11" font-weight="600">Quality Lead</text>
+  <text x="1128" y="37" fill="#1A1B23" font-size="13" font-weight="600">Dr. S. Vermeulen</text>
+  <rect y="64" width="1280" height="38" fill="#F0F3F9"/>
+  <line x1="0" y1="102" x2="1280" y2="102" stroke="#C4C5D7"/>
+  <circle cx="48" cy="83" r="4" fill="#434655"/>
+  <text x="60" y="88" fill="#1A1B23" font-size="13" font-weight="600">Brussels Central (BRU-01)</text>
+  <text x="1055" y="88" fill="#434655" font-size="12" font-family="'Space Mono', monospace">22 Dec 2026 • Morning Shift</text>
+  <text x="40" y="152" fill="#1A1B23" font-size="28" font-weight="700" font-family="'Space Grotesk', 'Segoe UI', sans-serif">Compliance Reports</text>
+  <text x="40" y="178" fill="#434655" font-size="14">Signed audit history, 7-day compliance trends, and exportable inspection logs.</text>
+  <rect x="954" y="132" width="132" height="40" rx="6" fill="#FFFFFF" stroke="#C4C5D7"/>
+  <text x="978" y="157" fill="#1A1B23" font-size="13" font-weight="600">Print Report</text>
+  <rect x="1098" y="132" width="142" height="40" rx="6" fill="#0037B0"/>
+  <text x="1124" y="157" fill="#FFFFFF" font-size="14" font-weight="600">↓  Export CSV</text>
+  <!-- Left Chart -->
+  <rect x="40" y="204" width="588" height="260" rx="8" fill="#FFFFFF" stroke="#C4C5D7"/>
+  <text x="64" y="238" fill="#1A1B23" font-size="18" font-weight="700" font-family="'Space Grotesk', 'Segoe UI', sans-serif">7-Day Checklist Compliance (%)</text>
+  <text x="64" y="258" fill="#434655" font-size="12">Network daily verification score vs 95% benchmark</text>
+  <text x="536" y="242" fill="#0037B0" font-size="12" font-family="'Space Mono', monospace">Avg 94.7%</text>
+  <line x1="64" y1="300" x2="604" y2="300" stroke="#E8ECF5" stroke-dasharray="4 4"/>
+  <line x1="64" y1="350" x2="604" y2="350" stroke="#E8ECF5" stroke-dasharray="4 4"/>
+  <line x1="64" y1="400" x2="604" y2="400" stroke="#E8ECF5" stroke-dasharray="4 4"/>
+  <rect x="78" y="316" width="46" height="104" rx="4" fill="#0037B0"/><text x="79" y="440" fill="#434655" font-size="11" font-family="'Space Mono', monospace">16 Dec</text><text x="88" y="309" fill="#1A1B23" font-size="11" font-family="'Space Mono', monospace">94%</text>
+  <rect x="154" y="294" width="46" height="126" rx="4" fill="#0037B0"/><text x="155" y="440" fill="#434655" font-size="11" font-family="'Space Mono', monospace">17 Dec</text><text x="164" y="287" fill="#1A1B23" font-size="11" font-family="'Space Mono', monospace">97%</text>
+  <rect x="230" y="330" width="46" height="90" rx="4" fill="#0037B0"/><text x="231" y="440" fill="#434655" font-size="11" font-family="'Space Mono', monospace">18 Dec</text><text x="240" y="323" fill="#1A1B23" font-size="11" font-family="'Space Mono', monospace">92%</text>
+  <rect x="306" y="302" width="46" height="118" rx="4" fill="#0037B0"/><text x="307" y="440" fill="#434655" font-size="11" font-family="'Space Mono', monospace">19 Dec</text><text x="316" y="295" fill="#1A1B23" font-size="11" font-family="'Space Mono', monospace">96%</text>
+  <rect x="382" y="286" width="46" height="134" rx="4" fill="#0037B0"/><text x="383" y="440" fill="#434655" font-size="11" font-family="'Space Mono', monospace">20 Dec</text><text x="392" y="279" fill="#1A1B23" font-size="11" font-family="'Space Mono', monospace">98%</text>
+  <rect x="458" y="310" width="46" height="110" rx="4" fill="#0037B0"/><text x="459" y="440" fill="#434655" font-size="11" font-family="'Space Mono', monospace">21 Dec</text><text x="468" y="303" fill="#1A1B23" font-size="11" font-family="'Space Mono', monospace">95%</text>
+  <rect x="534" y="338" width="46" height="82" rx="4" fill="#0037B0"/><text x="535" y="440" fill="#434655" font-size="11" font-family="'Space Mono', monospace">22 Dec</text><text x="544" y="331" fill="#1A1B23" font-size="11" font-family="'Space Mono', monospace">91%</text>
+  <!-- Right Chart -->
+  <rect x="652" y="204" width="588" height="260" rx="8" fill="#FFFFFF" stroke="#C4C5D7"/>
+  <text x="676" y="238" fill="#1A1B23" font-size="18" font-weight="700" font-family="'Space Grotesk', 'Segoe UI', sans-serif">Incidents by Protocol Category</text>
+  <text x="676" y="258" fill="#434655" font-size="12">Live breakdown across 4 recorded events</text>
+  <text x="1100" y="242" fill="#434655" font-size="12" font-family="'Space Mono', monospace">1/4 CAPA closed</text>
+  <g transform="translate(676,304)">
+    <text y="20" fill="#434655" font-size="13" font-weight="600">Sterilisation</text>
+    <rect x="128" y="0" width="350" height="28" rx="4" fill="#4D5B94"/>
+    <text x="492" y="20" fill="#1A1B23" font-size="13" font-family="'Space Mono', monospace" font-weight="700">2</text>
+  </g>
+  <g transform="translate(676,352)">
+    <text y="20" fill="#434655" font-size="13" font-weight="600">Clinical Waste</text>
+    <rect x="128" y="0" width="175" height="28" rx="4" fill="#4D5B94"/>
+    <text x="317" y="20" fill="#1A1B23" font-size="13" font-family="'Space Mono', monospace" font-weight="700">1</text>
+  </g>
+  <g transform="translate(676,400)">
+    <text y="20" fill="#434655" font-size="13" font-weight="600">Radiation</text>
+    <rect x="128" y="0" width="175" height="28" rx="4" fill="#4D5B94"/>
+    <text x="317" y="20" fill="#1A1B23" font-size="13" font-family="'Space Mono', monospace" font-weight="700">1</text>
+  </g>
+  <!-- Register -->
+  <rect x="40" y="484" width="1200" height="196" rx="8" fill="#FFFFFF" stroke="#C4C5D7"/>
+  <text x="64" y="518" fill="#1A1B23" font-size="18" font-weight="700" font-family="'Space Grotesk', 'Segoe UI', sans-serif">Audit Sign-Off Register</text>
+  <text x="1102" y="518" fill="#434655" font-size="12" font-family="'Space Mono', monospace">3 signed record(s)</text>
+  <rect x="41" y="534" width="1198" height="38" fill="#F0F3F9"/>
+  <line x1="40" y1="534" x2="1240" y2="534" stroke="#C4C5D7"/>
+  <line x1="40" y1="572" x2="1240" y2="572" stroke="#C4C5D7"/>
+  <text x="64" y="558" fill="#434655" font-size="12" font-weight="600">Date &amp; Shift</text>
+  <text x="278" y="558" fill="#434655" font-size="12" font-weight="600">Clinic</text>
+  <text x="374" y="558" fill="#434655" font-size="12" font-weight="600">Protocol</text>
+  <text x="606" y="558" fill="#434655" font-size="12" font-weight="600">Signed By</text>
+  <text x="802" y="558" fill="#434655" font-size="12" font-weight="600">Result</text>
+  <text x="942" y="558" fill="#434655" font-size="12" font-weight="600">Notes</text>
+  <text x="64" y="602" fill="#1A1B23" font-size="12" font-family="'Space Mono', monospace">21 Dec 2026 • 17:52 CET</text>
+  <text x="278" y="602" fill="#434655" font-size="12" font-family="'Space Mono', monospace">BRU-01</text>
+  <text x="374" y="602" fill="#1A1B23" font-size="13" font-weight="600">Sterilisation &amp; Hygiene</text>
+  <text x="606" y="602" fill="#1A1B23" font-size="13">Dr. S. Vermeulen</text>
+  <rect x="802" y="586" width="84" height="24" rx="12" fill="#DCFCE7"/>
+  <text x="814" y="602" fill="#14532D" font-size="11" font-weight="600">5/5 Passed</text>
+  <text x="942" y="602" fill="#434655" font-size="12">All autoclaves cleared evening cycle log.</text>
+  <line x1="40" y1="624" x2="1240" y2="624" stroke="#E8ECF5"/>
+  <text x="64" y="654" fill="#1A1B23" font-size="12" font-family="'Space Mono', monospace">22 Dec 2026 • 08:38 CET</text>
+  <text x="278" y="654" fill="#434655" font-size="12" font-family="'Space Mono', monospace">ANT-02</text>
+  <text x="374" y="654" fill="#1A1B23" font-size="13" font-weight="600">Radiation &amp; CBCT</text>
+  <text x="606" y="654" fill="#1A1B23" font-size="13">Dr. L. Peeters</text>
+  <rect x="802" y="638" width="84" height="24" rx="12" fill="#DCFCE7"/>
+  <text x="814" y="654" fill="#14532D" font-size="11" font-weight="600">4/4 Passed</text>
+  <text x="942" y="654" fill="#434655" font-size="12">Routine QA phantom check within tolerance.</text>
+</svg>

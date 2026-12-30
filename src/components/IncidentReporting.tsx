@@ -153,7 +153,10 @@ export const IncidentReporting: React.FC<IncidentReportingProps> = ({
       )}
 
       {/* Filter Toolbar */}
-      <div className="p-gutter-md rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant flex flex-wrap items-center justify-between gap-gutter-md">
+      <div
+        data-demo="incidents-toolbar"
+        className="p-gutter-md rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant flex flex-wrap items-center justify-between gap-gutter-md"
+      >
         <div className="flex flex-wrap items-center gap-gutter-xs">
           {(['All', 'Open', 'Investigating', 'Resolved'] as const).map((status) => {
             const active = statusFilter === status;
@@ -184,7 +187,7 @@ export const IncidentReporting: React.FC<IncidentReportingProps> = ({
       </div>
 
       {/* Incident List */}
-      <section className="flex flex-col gap-gutter-sm">
+      <section data-demo="incidents-list" className="flex flex-col gap-gutter-sm">
         {filtered.length === 0 ? (
           <div className="p-gutter-xl rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant text-center flex flex-col items-center gap-gutter-sm">
             <span className="material-symbols-outlined text-headline-lg text-light-outline">

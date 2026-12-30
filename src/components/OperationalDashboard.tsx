@@ -86,7 +86,10 @@ export const OperationalDashboard: React.FC<OperationalDashboardProps> = ({
       </div>
 
       {/* KPI Strip */}
-      <section className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-md">
+      <section
+        data-demo="kpi-strip"
+        className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-md"
+      >
         <div className="p-gutter-lg rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-gutter-xs">
           <span className="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">
             Shift Checklist Progress
@@ -139,7 +142,10 @@ export const OperationalDashboard: React.FC<OperationalDashboardProps> = ({
       {/* Main 2-column grid */}
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-gutter-lg items-start">
         {/* Protocol Readiness */}
-        <section className="lg:col-span-2 p-gutter-lg rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-gutter-md">
+        <section
+          data-demo="protocol-readiness"
+          className="lg:col-span-2 p-gutter-lg rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-gutter-md"
+        >
           <div className="flex items-center justify-between gap-gutter-md">
             <h2 className="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface">
               Protocol Readiness
@@ -217,7 +223,10 @@ export const OperationalDashboard: React.FC<OperationalDashboardProps> = ({
         </section>
 
         {/* Network Site Status */}
-        <section className="p-gutter-lg rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-gutter-md">
+        <section
+          data-demo="clinic-network"
+          className="p-gutter-lg rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-gutter-md"
+        >
           <h2 className="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface">
             Clinic Network
           </h2>
