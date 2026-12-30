@@ -1,0 +1,351 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quality Checklists — Dentaflow</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="16ee84189aea20ad===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#0037B0',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1D4ED8',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#4D5B94',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#DCE1FF',
+        'light-on-secondary-container': '#1D2C63',
+        'light-tertiary': '#8E0026',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#BA0035',
+        'light-on-tertiary-container': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F7F9FC',
+        'light-on-background': '#1A1B23',
+        'light-surface': '#F7F9FC',
+        'light-surface-dim': '#D9D9E5',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F0F3F9',
+        'light-surface-container': '#E8ECF5',
+        'light-surface-container-high': '#E0E5F0',
+        'light-surface-container-highest': '#D7DCE8',
+        'light-on-surface': '#1A1B23',
+        'light-surface-variant': '#E0E1F4',
+        'light-on-surface-variant': '#434655',
+        'light-outline': '#747686',
+        'light-outline-variant': '#C4C5D7',
+        'light-inverse-surface': '#2E3039',
+        'light-inverse-on-surface': '#F0F0FB',
+        'light-inverse-primary': '#B7C4FF',
+        'dark-primary': '#B7C4FF',
+        'dark-on-primary': '#002682',
+        'dark-primary-container': '#1D4ED8',
+        'dark-on-primary-container': '#CAD3FF',
+        'dark-secondary': '#B7C4FF',
+        'dark-on-secondary': '#1D2C63',
+        'dark-secondary-container': '#35437B',
+        'dark-on-secondary-container': '#A4B2F1',
+        'dark-tertiary': '#FFB3B6',
+        'dark-on-tertiary': '#68001A',
+        'dark-tertiary-container': '#BA0035',
+        'dark-on-tertiary-container': '#FFC7C9',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#11131B',
+        'dark-on-background': '#E2E1ED',
+        'dark-surface': '#11131B',
+        'dark-surface-dim': '#11131B',
+        'dark-surface-bright': '#373942',
+        'dark-surface-container-lowest': '#0C0E16',
+        'dark-surface-container-low': '#1A1B23',
+        'dark-surface-container': '#1E1F27',
+        'dark-surface-container-high': '#282932',
+        'dark-surface-container-highest': '#33343D',
+        'dark-on-surface': '#E2E1ED',
+        'dark-surface-variant': '#434655',
+        'dark-on-surface-variant': '#C4C5D7',
+        'dark-outline': '#8E90A0',
+        'dark-outline-variant': '#434655',
+        'dark-inverse-surface': '#E2E1ED',
+        'dark-inverse-on-surface': '#2E3039',
+        'dark-inverse-primary': '#2151DA',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Space Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-md': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+    <!-- Persistent Top App Shell -->
+    <header class="bg-light-surface-container-lowest border-b border-light-outline-variant sticky top-0 z-20">
+      <div class="max-w-7xl mx-auto px-page-margin h-16 flex items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-lg">
+          <div class="flex items-center gap-gutter-sm">
+            <div class="w-8 h-8 rounded bg-light-primary text-light-on-primary flex items-center justify-center">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">clinical_notes</span>
+            </div>
+            <span class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Dentaflow</span>
+          </div>
+
+          <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-gutter-xs">
+            <a href="../operational-dashboard/OperationalDashboard.html" class="px-gutter-md py-gutter-sm rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-md transition-colors duration-state-change" data-design-text-token="label-md">Dashboard</a>
+            <a href="#checklists" aria-current="page" class="px-gutter-md py-gutter-sm rounded bg-light-secondary-container text-light-on-secondary-container font-label text-label-md" data-design-text-token="label-md">Checklists</a>
+            <a href="../incident-reporting/IncidentReporting.html" class="px-gutter-md py-gutter-sm rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-md transition-colors duration-state-change" data-design-text-token="label-md">Incidents</a>
+            <a href="../action-management/ActionManagement.html" class="px-gutter-md py-gutter-sm rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-md transition-colors duration-state-change" data-design-text-token="label-md">Actions</a>
+            <a href="../reporting-overview/ReportingOverview.html" class="px-gutter-md py-gutter-sm rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-md transition-colors duration-state-change" data-design-text-token="label-md">Reports</a>
+          </nav>
+        </div>
+
+        <div class="flex items-center gap-gutter-md">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="hidden sm:inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Quality Lead</span>
+            <span class="font-label text-label-md text-light-on-surface hidden sm:inline" data-design-text-token="label-md">Dr. S. Vermeulen</span>
+          </div>
+          <a href="../login-roles/SecureLogin.html" aria-label="Sign out" class="inline-flex items-center justify-center w-9 h-9 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">logout</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="bg-light-surface-container-low border-t border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-page-margin py-gutter-sm flex flex-wrap items-center justify-between gap-gutter-md">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-light-on-surface-variant text-title-md" aria-hidden="true">location_on</span>
+            <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Brussels Central (BRU-01)</span>
+          </div>
+          <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">22 Dec 2026 • Morning Shift</span>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-7xl w-full mx-auto px-page-margin py-gutter-xl flex flex-col gap-gutter-lg">
+      <!-- Page Header + Progress -->
+      <div class="flex flex-wrap items-end justify-between gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <h1 class="font-headline text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Quality Checklist Module</h1>
+          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Complete daily clinical safety protocols and sign off equipment verification.</p>
+        </div>
+        <button id="signoff-btn" type="button" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">verified</span>
+          <span data-design-text-token="label-lg">Sign Off Audit</span>
+        </button>
+      </div>
+
+      <!-- Category Tabs + Progress Bar -->
+      <div class="p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-col gap-gutter-md">
+        <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+          <div class="flex flex-wrap items-center gap-gutter-xs" role="tablist" aria-label="Checklist templates">
+            <button type="button" role="tab" aria-selected="true" data-tab="sterilisation" class="tab-btn px-gutter-md py-gutter-sm rounded bg-light-secondary-container text-light-on-secondary-container font-label text-label-md">Sterilisation &amp; Hygiene</button>
+            <button type="button" role="tab" aria-selected="false" data-tab="radiation" class="tab-btn px-gutter-md py-gutter-sm rounded text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-md">Radiation &amp; CBCT</button>
+            <button type="button" role="tab" aria-selected="false" data-tab="emergency" class="tab-btn px-gutter-md py-gutter-sm rounded text-light-on-surface-variant hover:bg-light-surface-container-low font-label text-label-md">Emergency Readiness</button>
+          </div>
+          <div class="flex items-center gap-gutter-sm">
+            <span class="font-mono text-mono-md text-light-on-surface tabular-nums" id="progress-text" data-design-text-token="mono-md">3 / 5 verified (60%)</span>
+          </div>
+        </div>
+        <div class="w-full h-2 rounded-full bg-light-surface-container overflow-hidden">
+          <div id="progress-bar" class="h-full bg-light-primary rounded-full transition-colors duration-state-change" style="width: 60%;"></div>
+        </div>
+      </div>
+
+      <!-- Checklist Items -->
+      <section aria-label="Checklist verification items" class="flex flex-col gap-gutter-sm" id="checklist-items">
+        <article class="checklist-row p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-wrap items-center justify-between gap-gutter-md" data-checked="true">
+          <div class="flex items-start gap-gutter-md">
+            <input type="checkbox" checked class="item-check mt-1 w-5 h-5 rounded border-light-outline-variant text-light-primary focus:ring-light-primary">
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">CHK-01</span>
+                <h2 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Bowie-Dick vacuum penetration test passed on AUTOCLAVE-BRU-02</h2>
+              </div>
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Cycle #4182 • 134°C for 3.5 min • Verified 07:45</span>
+            </div>
+          </div>
+          <span class="status-pill inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container font-label text-label-sm" data-design-text-token="label-sm">Passed</span>
+        </article>
+
+        <article class="checklist-row p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-wrap items-center justify-between gap-gutter-md" data-checked="true">
+          <div class="flex items-start gap-gutter-md">
+            <input type="checkbox" checked class="item-check mt-1 w-5 h-5 rounded border-light-outline-variant text-light-primary focus:ring-light-primary">
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">CHK-02</span>
+                <h2 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Dental unit water-line flush completed across Chairs 1–6</h2>
+              </div>
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">2-minute morning purge • Verified 07:55</span>
+            </div>
+          </div>
+          <span class="status-pill inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container font-label text-label-sm" data-design-text-token="label-sm">Passed</span>
+        </article>
+
+        <article class="checklist-row p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-wrap items-center justify-between gap-gutter-md" data-checked="true">
+          <div class="flex items-start gap-gutter-md">
+            <input type="checkbox" checked class="item-check mt-1 w-5 h-5 rounded border-light-outline-variant text-light-primary focus:ring-light-primary">
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">CHK-03</span>
+                <h2 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Ultrasonic washer detergent concentration and seal check</h2>
+              </div>
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">2% enzymatic dilution • Verified 08:05</span>
+            </div>
+          </div>
+          <span class="status-pill inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container font-label text-label-sm" data-design-text-token="label-sm">Passed</span>
+        </article>
+
+        <article class="checklist-row p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-wrap items-center justify-between gap-gutter-md" data-checked="false">
+          <div class="flex items-start gap-gutter-md">
+            <input type="checkbox" class="item-check mt-1 w-5 h-5 rounded border-light-outline-variant text-light-primary focus:ring-light-primary">
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">CHK-04</span>
+                <h2 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Spore biological indicator batch log recorded for sterilisation room</h2>
+              </div>
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Weekly incubation verification • Pending sign-off</span>
+            </div>
+          </div>
+          <span class="status-pill inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-warning-container text-on-warning-container font-label text-label-sm" data-design-text-token="label-sm">Pending</span>
+        </article>
+
+        <article class="checklist-row p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant flex flex-wrap items-center justify-between gap-gutter-md" data-checked="false">
+          <div class="flex items-start gap-gutter-md">
+            <input type="checkbox" class="item-check mt-1 w-5 h-5 rounded border-light-outline-variant text-light-primary focus:ring-light-primary">
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">CHK-05</span>
+                <h2 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Clinical waste sharps containers below 75% fill line</h2>
+              </div>
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Rooms 1–6 &amp; Steri-Bay • Pending check</span>
+            </div>
+          </div>
+          <span class="status-pill inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-warning-container text-on-warning-container font-label text-label-sm" data-design-text-token="label-sm">Pending</span>
+        </article>
+      </section>
+
+      <div id="signoff-banner" hidden class="flex items-center justify-between p-gutter-md rounded-md bg-success-container text-on-success-container">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">check_circle</span>
+          <span class="font-label text-label-md" data-design-text-token="label-md" id="signoff-msg">Audit signed off by Dr. S. Vermeulen at 09:45 CET.</span>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      const checks = document.querySelectorAll('.item-check');
+      const progressText = document.getElementById('progress-text');
+      const progressBar = document.getElementById('progress-bar');
+      const signoffBtn = document.getElementById('signoff-btn');
+      const signoffBanner = document.getElementById('signoff-banner');
+
+      function updateProgress() {
+        const total = checks.length;
+        let done = 0;
+        checks.forEach(function (cb) {
+          const row = cb.closest('.checklist-row');
+          const pill = row.querySelector('.status-pill');
+          if (cb.checked) {
+            done++;
+            pill.textContent = 'Passed';
+            pill.className = 'status-pill inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container font-label text-label-sm';
+          } else {
+            pill.textContent = 'Pending';
+            pill.className = 'status-pill inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-warning-container text-on-warning-container font-label text-label-sm';
+          }
+        });
+        const pct = Math.round((done / total) * 100);
+        progressText.textContent = done + ' / ' + total + ' verified (' + pct + '%)';
+        progressBar.style.width = pct + '%';
+      }
+
+      checks.forEach(function (cb) {
+        cb.addEventListener('change', updateProgress);
+      });
+
+      signoffBtn.addEventListener('click', function () {
+        signoffBanner.hidden = false;
+      });
+    })();
+  </script>
+
+
+</body></html>
